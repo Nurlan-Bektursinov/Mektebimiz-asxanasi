@@ -1,0 +1,26 @@
+h1 {
+    text-align: center;
+}
+
+.a {
+    font-weight: bold;
+    font-size: 30px;
+    color: blue;
+}
+
+.b {
+    font-size: 20px;
+    color: green;
+}
+
+.c {
+    font-style: italic;
+    font-size: 18px;
+    text-align: center;
+    color: purple;
+}
+
+.d {
+    color: red;
+    text-decoration: underline;
+}
